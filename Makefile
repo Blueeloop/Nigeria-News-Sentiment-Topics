@@ -1,4 +1,4 @@
-.PHONY: collect analyze all
+.PHONY: collect analyze validate all
 
 collect:
 	py -3 src/collect_headlines.py
@@ -6,4 +6,7 @@ collect:
 analyze:
 	py -3 src/analyze_sentiment_topics.py
 
-all: collect analyze
+validate:
+	py -3 src/validate_data.py
+
+all: collect analyze validate

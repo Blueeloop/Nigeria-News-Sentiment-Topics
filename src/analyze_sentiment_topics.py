@@ -206,6 +206,10 @@ def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     FIG.mkdir(parents=True, exist_ok=True)
     df = pd.read_csv(DATA)
+    required = {'topic','title','published_date'}
+    missing = required - set(df.columns)
+    if missing:
+        raise ValueError(f'missing required columns: {sorted(missing)}')
     df['clean_title'] = df['title'].apply(clean_text)
     df = df[df['clean_title'].str.len() > 10].copy()
     df = df.drop_duplicates(subset=['topic', 'clean_title']).reset_index(drop=True)

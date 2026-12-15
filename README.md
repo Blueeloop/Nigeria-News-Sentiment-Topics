@@ -88,8 +88,11 @@ Details: `docs/methodology.md`.
 ```bash
 py -3 -m pip install -r requirements.txt
 py -3 src/collect_headlines.py        # collect headlines (RSS)
+py -3 src/validate_data.py            # validate collected dataset
 py -3 src/analyze_sentiment_topics.py # sentiment + topics + figures
 ```
+
+Or use `make collect`, `make validate`, `make analyze`.
 
 ## Limitations & Next Steps
 

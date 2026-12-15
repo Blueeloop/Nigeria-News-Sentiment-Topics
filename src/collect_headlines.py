@@ -55,7 +55,11 @@ def main() -> None:
     all_rows = []
     for topic, query in QUERIES.items():
         for after, before in WINDOWS:
-            rows = fetch(query, after, before)
+            try:
+                rows = fetch(query, after, before)
+            except Exception as exc:
+                print(f"WARN: {topic} {after}..{before} failed: {exc}")
+                rows = []
             for r in rows:
                 r["topic"] = topic
             all_rows.extend(rows)

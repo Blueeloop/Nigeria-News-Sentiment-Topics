@@ -1,0 +1,4 @@
+topic,headlines,vader_mean,vader_pos_share,vader_neg_share,vader_neu_share,transformer_mean,transformer_pos_share,transformer_neg_share
+elections,866,0.0289,0.3037,0.2483,0.448,-0.0678,0.465,0.535
+fuel_subsidy,466,-0.0531,0.2854,0.3519,0.3627,-0.2708,0.36,0.64
+naira,910,0.0547,0.3407,0.2341,0.4253,-0.2927,0.35,0.65

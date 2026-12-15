@@ -1,0 +1,119 @@
+{
+  "n_headlines": 2242,
+  "date_range": {
+    "min": "2024-12-01",
+    "max": "2025-12-01"
+  },
+  "sources": 214,
+  "by_topic": {
+    "naira": 910,
+    "elections": 866,
+    "fuel_subsidy": 466
+  },
+  "vader_overall_mean": 0.0223,
+  "vader_by_topic_mean": {
+    "elections": 0.0289,
+    "fuel_subsidy": -0.0531,
+    "naira": 0.0547
+  },
+  "transformer_model": "distilbert-base-uncased-finetuned-sst-2-english",
+  "topic_terms": {
+    "topic_1": [
+      "rate",
+      "exchange rate",
+      "exchange",
+      "today",
+      "rate today",
+      "2025",
+      "dollar naira",
+      "naira exchange",
+      "dollar",
+      "november"
+    ],
+    "topic_2": [
+      "election",
+      "2027",
+      "tinubu",
+      "president",
+      "2027 election",
+      "obi",
+      "presidential",
+      "peter",
+      "nigerians",
+      "peter obi"
+    ],
+    "topic_3": [
+      "naira",
+      "market",
+      "official",
+      "n1",
+      "dollar",
+      "gains",
+      "official market",
+      "naira gains",
+      "dollar official",
+      "fx"
+    ],
+    "topic_4": [
+      "nigeria",
+      "fuel",
+      "electoral",
+      "2025",
+      "subsidy",
+      "10",
+      "says",
+      "dangote",
+      "economic",
+      "democracy"
+    ]
+  },
+  "topic_summary": [
+    {
+      "topic": "elections",
+      "headlines": 866,
+      "vader_mean": 0.0289,
+      "vader_pos_share": 0.3037,
+      "vader_neg_share": 0.2483,
+      "vader_neu_share": 0.448,
+      "transformer_mean": -0.0678,
+      "transformer_pos_share": 0.465,
+      "transformer_neg_share": 0.535
+    },
+    {
+      "topic": "fuel_subsidy",
+      "headlines": 466,
+      "vader_mean": -0.0531,
+      "vader_pos_share": 0.2854,
+      "vader_neg_share": 0.3519,
+      "vader_neu_share": 0.3627,
+      "transformer_mean": -0.2708,
+      "transformer_pos_share": 0.36,
+      "transformer_neg_share": 0.64
+    },
+    {
+      "topic": "naira",
+      "headlines": 910,
+      "vader_mean": 0.0547,
+      "vader_pos_share": 0.3407,
+      "vader_neg_share": 0.2341,
+      "vader_neu_share": 0.4253,
+      "transformer_mean": -0.2927,
+      "transformer_pos_share": 0.35,
+      "transformer_neg_share": 0.65
+    }
+  ],
+  "notes": [
+    "Headlines collected from Google News RSS (en-NG) for naira, fuel subsidy, and Nigeria election queries across monthly windows.",
+    "VADER is lexicon/rule-based; transformer model (when available) provides a contextual comparison.",
+    "Sarcasm, Nigerian English/Pidgin, and headline framing can mislead sentiment models.",
+    "This is descriptive headline analysis, not a causal measure of public opinion."
+  ],
+  "transformer_overall_mean": -0.2104,
+  "transformer_by_topic_mean": {
+    "elections": -0.0678,
+    "fuel_subsidy": -0.2708,
+    "naira": -0.2927
+  },
+  "transformer_scored_n": 600,
+  "label_agreement_vader_vs_transformer": 0.4267
+}
